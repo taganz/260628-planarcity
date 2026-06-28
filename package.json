@@ -1,0 +1,10 @@
+{
+  "name": "planarcity",
+  "private": true,
+  "scripts": {
+    "generate": "node scripts/generate-instagram.js"
+  },
+  "devDependencies": {
+    "puppeteer": "^25.2.1"
+  }
+}

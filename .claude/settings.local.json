@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(run)",
+      "Skill(run:*)",
+      "Bash(node check_sketch.js)",
+      "Bash(npm init *)",
+      "Bash(npm install *)",
+      "Bash(node check_sketch2.js)",
+      "Bash(netstat -ano)",
+      "Bash(powershell -Command \"Stop-Process -Id 49940 -Force\")",
+      "Bash(node check_random.js)",
+      "Bash(powershell -Command \"Stop-Process -Id 40620 -Force\")"
+    ]
+  }
+}
